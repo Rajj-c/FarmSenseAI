@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "होम",
+    "crop": "फसल",
+    "pest": "कीट",
+    "market": "बाज़ार",
+    "water": "पानी",
+    "logout": "लॉग आउट"
+  },
+  "home": {
+    "greeting": "शुभ {timeOfDay}, {name} 👋",
+    "weather": "आज का मौसम",
+    "tipOfDay": "आज का सुझाव",
+    "seasonAlert": "मौसमी अलर्ट",
+    "recentActivity": "हाल की गतिविधि",
+    "cropRec": "फसल की सिफारिश",
+    "cropRecDesc": "मिट्टी, स्थान और मौसम के आधार पर अनुकूलित सुझाव",
+    "pestCheck": "कीट और रोग की जांच",
+    "pestCheckDesc": "लक्षण बताएं और तुरंत AI निदान प्राप्त करें",
+    "marketPrices": "बाज़ार के भाव",
+    "marketPricesDesc": "सही समय पर बेचने के लिए आज के मंडी भाव",
+    "waterPlanner": "सिंचाई योजनाकार",
+    "waterPlannerDesc": "फसल और स्थानीय मौसम पर आधारित स्मार्ट सिंचाई",
+    "morning": "प्रभात",
+    "afternoon": "दोपहर",
+    "evening": "संध्या"
+  },
+  "auth": {
+    "loginTitle": "लॉगिन या रजिस्टर",
+    "phoneLabel": "फ़ोन नंबर",
+    "sendOtp": "OTP भेजें",
+    "enterOtp": "OTP दर्ज करें",
+    "verifyOtp": "OTP सत्यापित करें"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "submit": "जमा करें"
+  }
+}

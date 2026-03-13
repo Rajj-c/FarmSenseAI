@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "முகப்பு",
+    "crop": "பயிர்",
+    "pest": "பூச்சி",
+    "market": "சந்தை",
+    "water": "நீர்",
+    "logout": "வெளியேறு"
+  },
+  "home": {
+    "greeting": "இனிய {timeOfDay}, {name} 👋",
+    "weather": "இன்றைய வானிலை",
+    "tipOfDay": "இன்றைய குறிப்பு",
+    "seasonAlert": "பருவகால எச்சரிக்கை",
+    "recentActivity": "சமீபத்திய செயல்பாடு",
+    "cropRec": "பயிர் பரிந்துரை",
+    "cropRecDesc": "மண், இடம் & பருவத்தின் அடிப்படையில் பயிர் ஆலோசனைகள்",
+    "pestCheck": "பூச்சி & நோய் கண்டறிதல்",
+    "pestCheckDesc": "பயிரின் அறிகுறிகளை கூறி AI மூலம் நோயறிதல் பெறுங்கள்",
+    "marketPrices": "சந்தை விலைகள்",
+    "marketPricesDesc": "சரியான நேரத்தில் விற்க இன்றைய மண்டி விலைகள்",
+    "waterPlanner": "நீர்ப்பாசன திட்டம்",
+    "waterPlannerDesc": "பயிர் & வானிலை அடிப்படையில் ஸ்மார்ட் நீர்ப்பாசன அட்டவணை",
+    "morning": "காலை",
+    "afternoon": "மதியம்",
+    "evening": "இரவு"
+  },
+  "auth": {
+    "loginTitle": "உள்நுழைய",
+    "phoneLabel": "தொலைபேசி எண்",
+    "sendOtp": "OTP அனுப்பு",
+    "enterOtp": "OTP உள்ளிடவும்",
+    "verifyOtp": "OTP ஐ சரிபார்க்கவும்"
+  },
+  "common": {
+    "loading": "ஏற்றுகிறது...",
+    "submit": "சமர்ப்பி"
+  }
+}

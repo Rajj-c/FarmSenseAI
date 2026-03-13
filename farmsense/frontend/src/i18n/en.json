@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Home",
+    "crop": "Crop",
+    "pest": "Pest",
+    "market": "Market",
+    "water": "Water",
+    "logout": "Logout"
+  },
+  "home": {
+    "greeting": "Good {timeOfDay}, {name} 👋",
+    "weather": "Today's Weather Advisory",
+    "tipOfDay": "Tip of the Day",
+    "seasonAlert": "Seasonal Alert",
+    "recentActivity": "Recent Activity",
+    "cropRec": "Crop Recommendation",
+    "cropRecDesc": "Get personalized crop suggestions based on your soil, location & season",
+    "pestCheck": "Pest & Disease Check",
+    "pestCheckDesc": "Describe your crop's symptoms and get instant AI diagnosis",
+    "marketPrices": "Market Prices",
+    "marketPricesDesc": "Today's mandi prices to help you sell at the right time",
+    "waterPlanner": "Irrigation Planner",
+    "waterPlannerDesc": "Smart watering schedule based on your crop and local weather",
+    "morning": "morning",
+    "afternoon": "afternoon",
+    "evening": "evening"
+  },
+  "auth": {
+    "loginTitle": "Login or Register",
+    "phoneLabel": "Phone Number",
+    "sendOtp": "Send OTP",
+    "enterOtp": "Enter OTP",
+    "verifyOtp": "Verify OTP"
+  },
+  "common": {
+    "loading": "Loading...",
+    "submit": "Submit"
+  }
+}
